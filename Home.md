@@ -15,7 +15,8 @@ The transformation from Matsubara / momentum space to Matsubara / real space was
 This code depends on ALPSCore and DMFT.  Once you have those libraries installed, you can compile this code by:
 1. `git clone` this repo
 2. `cd` into the repo and make a build directory, ex `mkdir 000build`
-3. `cd` into the build directory and run `cmake`.  You will need to provide `cmake` with the locations of your ALPSCore and DMFT installations.  For example, `cmake -DALPSCore_DIR=/home/oryx/ALPSCore_Joe/install/share/ALPSCore/ -DDMFT_DIR=/home/oryx/ALPSCore_Joe/install/ -DCMAKE_INSTALL_PREFIX=/home/oryx/ALPSCore_Joe/install/ ..`
+3. `cd` into the build directory and run `cmake`.  You will need to provide `cmake` with the locations of your ALPSCore and DMFT installations.  For example, 
+`cmake -DALPSCore_DIR=/home/oryx/ALPSCore_Joe/install/share/ALPSCore/ -DDMFT_DIR=/home/oryx/ALPSCore_Joe/install/ -DCMAKE_INSTALL_PREFIX=/home/oryx/ALPSCore_Joe/install/ ..`
 
 # Running the Code
 
