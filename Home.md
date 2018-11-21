@@ -20,6 +20,7 @@ This code depends on ALPSCore and DMFT.  Once you have those libraries installed
 `cmake -DALPSCore_DIR=/home/oryx/ALPSCore_Joe/install/share/ALPSCore/ -DDMFT_DIR=/home/oryx/ALPSCore_Joe/install/ -DCMAKE_INSTALL_PREFIX=/home/oryx/ALPSCore_Joe/install/ ..`
 
 This command can be found in the `HowBuilt.txt` file in the repo.
+
 4. Compile the program with `make`. If you wish you can also install it with `make install`.
 
 # Running the Code
