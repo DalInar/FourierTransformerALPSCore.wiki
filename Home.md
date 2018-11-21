@@ -5,9 +5,11 @@ This program uses the GFtools library from ALPSCore and the Cluster library from
 
 The transformations are performed in the following orders:
 
-1. ![f1]
+![f1]
 
-2. ![f2]
+![f2]
+
+The transformation from Matsubara / momentum space to Matsubara / real space was written for this program.  The other transformations are done with code contained in the DMFT cluster library.
 
 # Installation
 
