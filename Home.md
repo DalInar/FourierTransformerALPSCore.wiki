@@ -5,9 +5,9 @@ This program uses the GFtools library from ALPSCore and the Cluster library from
 
 The transformations are performed in the following orders:
 
-![f1]
+1. ![f1]
 
-![f2]
+2. ![f2]
 
 # Installation
 
