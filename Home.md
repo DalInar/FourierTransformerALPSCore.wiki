@@ -6,6 +6,7 @@ This program uses the GFtools library from ALPSCore and the Cluster library from
 The transformations are performed in the following orders:
 
 ![f1]
+
 ![f2]
 
 # Installation
@@ -13,5 +14,5 @@ The transformations are performed in the following orders:
 # Running the Code
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=G(i\omega_n,k)\rightarrowG(i\omega_n,x)
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
