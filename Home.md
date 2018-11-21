@@ -12,6 +12,9 @@ The transformations are performed in the following orders:
 The transformation from Matsubara / momentum space to Matsubara / real space was written for this program.  The other transformations are done with code contained in the DMFT cluster library.
 
 # Installation
+This code depends on ALPSCore and DMFT.  Once you have those libraries installed, you can compile this code by:
+1. `git clone` this repo
+2. `cd` into the repo and make a build directory, ex `mkdir 000build`
 
 # Running the Code
 
